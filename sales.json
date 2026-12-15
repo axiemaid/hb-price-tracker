@@ -87160,5 +87160,53 @@
     "notes": "",
     "error_print": true,
     "logged_at": "2026-12-07T16:35:34.260Z"
+  },
+  {
+    "item_id": "m68339448095",
+    "title": "I*r様 ワンピース カードダス ミス・オールサンデー S100",
+    "price_jpy": 10508,
+    "price_display": "¥10,508",
+    "sold_date": "2026-12-08",
+    "card_id": "s100",
+    "grade": "A",
+    "notes": "",
+    "error_print": false,
+    "logged_at": "2026-12-08T11:59:04.417Z"
+  },
+  {
+    "item_id": "m62711271772",
+    "title": "ネ*ト様 ゴムゴムの実 ワンピース カードダス ハイパーバトル　S03 初期　朗",
+    "price_jpy": 30100,
+    "price_display": "¥30,100",
+    "sold_date": "2026-12-13",
+    "card_id": "s03",
+    "grade": "B",
+    "notes": "",
+    "error_print": true,
+    "logged_at": "2026-12-15T06:44:28.512Z"
+  },
+  {
+    "item_id": "m51196711324",
+    "title": "ONE PIECE カードダス ハイパーバトル　 ゴムゴムの実 S03",
+    "price_jpy": 18800,
+    "price_display": "¥18,800",
+    "sold_date": "2026-12-10",
+    "card_id": "s03",
+    "grade": "B",
+    "notes": "",
+    "error_print": false,
+    "logged_at": "2026-12-15T06:45:01.918Z"
+  },
+  {
+    "item_id": "m52934813143",
+    "title": "K*n様 ワンピース カードダス ゴムゴムの実 S03",
+    "price_jpy": 14100,
+    "price_display": "¥14,100",
+    "sold_date": "2026-12-13",
+    "card_id": "s03",
+    "grade": "C",
+    "notes": "",
+    "error_print": true,
+    "logged_at": "2026-12-15T06:45:50.767Z"
   }
 ]
